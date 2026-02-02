@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MCN ORA | Diocese of Ifaki</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        church: {
+                            primary: '#2c3e50',
+                            secondary: '#a0855b',
+                            accent: '#f8f9fa',
+                            text: '#333333'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@700&display=swap');
+        .hero-gradient { background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)); }
+    </style>
+</head>
+<body class="bg-white text-church-text font-sans antialiased">
+
+    <header class="fixed w-full z-50 bg-white shadow-sm" id="main-nav">
+        <nav class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="#" class="flex items-center space-x-3 group">
+                <div class="flex-shrink-0">
+                    <img src="/image/methodistlogo.jpg" alt="MCN Logo" class="h-12 w-auto md:h-14 object-contain">
+                </div>
+                <div class="flex flex-col border-l pl-3 border-gray-200">
+                    <span class="text-sm md:text-xl font-serif font-bold text-church-primary leading-none uppercase tracking-tight">
+                        Methodist Church Nigeria
+                    </span>
+                    <span class="text-[8px] md:text-[10px] uppercase tracking-[0.1em] font-bold text-church-secondary mt-1">
+                        Diocese of Ifaki | Ora Circuit
+                    </span>
+                </div>
+            </a>
+
+            <div class="hidden lg:flex space-x-8 items-center">
+                <a href="#home" class="text-xs font-bold uppercase tracking-widest hover:text-church-secondary transition">Home</a>
+                <a href="#about" class="text-xs font-bold uppercase tracking-widest hover:text-church-secondary transition">About</a>
+                <a href="#hierarchy" class="text-xs font-bold uppercase tracking-widest hover:text-church-secondary transition">Leadership</a>
+                <a href="#ministries" class="text-xs font-bold uppercase tracking-widest hover:text-church-secondary transition">Ministries</a>
+                <a href="#events" class="text-xs font-bold uppercase tracking-widest hover:text-church-secondary transition">Events</a>
+                <a href="#contact" class="bg-church-primary text-white px-5 py-2.5 rounded-sm text-xs font-bold uppercase tracking-widest hover:bg-church-secondary transition">Visit Us</a>
+            </div>
+
+            <button class="lg:hidden p-2 text-church-primary" id="menu-toggle">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </nav>
+        
+        <div class="hidden lg:hidden bg-church-primary text-white p-6 space-y-4" id="mobile-menu">
+            <a href="#home" class="block text-sm font-bold">Home</a>
+            <a href="#about" class="block text-sm font-bold">About</a>
+            <a href="#hierarchy" class="block text-sm font-bold">Leadership</a>
+            <a href="#ministries" class="block text-sm font-bold">Ministries</a>
+            <a href="#contact" class="block text-sm font-bold text-church-secondary">Contact</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="relative h-[90vh] flex items-center justify-center text-center text-white">
+            <div class="absolute inset-0 z-0">
+                <img src="/image/church2.jpg" alt="Church Interior" class="w-full h-full object-cover">
+                <div class="absolute inset-0 hero-gradient"></div>
+            </div>
+            <div class="relative z-10 px-4 max-w-4xl">
+                <h1 class="text-3xl md:text-5xl font-serif font-bold mb-6 leading-tight">
+                    Methodist Church is a welcoming faith community, rooted in Scripture.
+                </h1>
+                <p class="text-lg mb-8 opacity-90 max-w-2xl mx-auto italic">"To be one of the largest and spiritually vibrant Churches in Nigeria"</p>
+                <div class="flex flex-col sm:flex-row justify-center gap-4">
+                    <a href="#about" class="bg-church-secondary text-white px-8 py-3 font-bold uppercase text-xs tracking-widest hover:bg-white hover:text-church-primary transition">Our History</a>
+                    <a href="#contact" class="border-2 border-white text-white px-8 py-3 font-bold uppercase text-xs tracking-widest hover:bg-white hover:text-church-primary transition">Get in Touch</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="hierarchy" class="py-20 bg-church-accent">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-church-secondary font-bold uppercase tracking-widest text-xs mb-2">Structure & Governance</h2>
+                    <h3 class="text-3xl font-serif font-bold text-church-primary">Church Hierarchy</h3>
+                </div>
+                
+                <div class="max-w-5xl mx-auto space-y-8">
+                    <div class="flex justify-center">
+                        <div class="bg-white p-6 shadow-sm border-t-4 border-church-primary text-center max-w-sm w-full">
+                            <h4 class="font-bold text-lg text-church-primary">The Bishop</h4>
+                            <p class="text-[10px] font-bold text-church-secondary uppercase tracking-widest">Diocese of Ifaki</p>
+                        </div>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <div class="bg-white p-6 shadow-sm border-l-4 border-church-secondary">
+                            <h4 class="font-bold text-church-primary">The Presbyter</h4>
+                            <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Ora Circuit</p>
+                        </div>
+                        <div class="bg-white p-6 shadow-sm border-l-4 border-church-secondary">
+                            <h4 class="font-bold text-church-primary">The Priest-In-Charge</h4>
+                            <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Local Assembly</p>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+                        <div class="bg-white/50 p-4 rounded border border-gray-100">
+                            <p class="text-xs font-bold text-church-primary">Lay President</p>
+                        </div>
+                        <div class="bg-white/50 p-4 rounded border border-gray-100">
+                            <p class="text-xs font-bold text-church-primary">Circuit Steward</p>
+                        </div>
+                        <div class="bg-white/50 p-4 rounded border border-gray-100">
+                            <p class="text-xs font-bold text-church-primary">Society Stewards</p>
+                        </div>
+                        <div class="bg-white/50 p-4 rounded border border-gray-100">
+                            <p class="text-xs font-bold text-church-primary">Class Leaders</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <img src="/image/church.jpg" alt="Church Building" class="rounded shadow-xl">
+                    <div>
+                        <h2 class="text-church-secondary font-bold uppercase tracking-widest text-sm mb-2">Since 1842</h2>
+                        <h3 class="text-3xl font-serif font-bold text-church-primary mb-6">Our Heritage</h3>
+                        <p class="text-gray-600 mb-6 text-sm leading-relaxed">Rooted in faith and guided by Methodist tradition, we grow together in love, discipleship, and service to our wider community.</p>
+                        <div class="space-y-4">
+                            <div class="border-l-4 border-church-secondary pl-4">
+                                <h4 class="font-bold text-church-primary uppercase text-xs">Mission</h4>
+                                <p class="text-xs text-gray-500">To consistently win more souls for Christ, develop spiritually fulfilled members, and remain active in serving humanity.</p>
+                            </div>
+                            <div class="border-l-4 border-church-secondary pl-4">
+                                <h4 class="font-bold text-church-primary uppercase text-xs">Vision</h4>
+                                <p class="text-xs text-gray-500">To be one of the largest and spiritually vibrant Churches in Nigeria.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="ministries" class="py-20 bg-church-accent">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl font-serif font-bold text-church-primary mb-12 text-center">Our Fellowships</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="bg-white p-8 border-b-4 border-church-secondary shadow-sm text-center">
+                        <h4 class="text-lg font-bold mb-2">Youth & Children</h4>
+                        <p class="text-xs text-gray-500">Nurturing the next generation.</p>
+                    </div>
+                    <div class="bg-white p-8 border-b-4 border-church-secondary shadow-sm text-center">
+                        <h4 class="text-lg font-bold mb-2">Men's Fellowship</h4>
+                        <p class="text-xs text-gray-500">Building godly men for service.</p>
+                    </div>
+                    <div class="bg-white p-8 border-b-4 border-church-secondary shadow-sm text-center">
+                        <h4 class="text-lg font-bold mb-2">Women's Fellowship</h4>
+                        <p class="text-xs text-gray-500">Strength and grace in the home.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="events" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl font-serif font-bold text-church-primary mb-12 text-center">Weekly Activities</h2>
+                <div class="max-w-2xl mx-auto space-y-4">
+                    <div class="flex items-center justify-between bg-gray-50 p-6 rounded border-l-4 border-church-secondary">
+                        <div>
+                            <h4 class="font-bold text-church-primary">Bible Study</h4>
+                            <p class="text-xs text-gray-500">Mondays • 4:00 PM</p>
+                        </div>
+                        <span class="text-[10px] font-bold uppercase text-church-secondary">Study</span>
+                    </div>
+                    <div class="flex items-center justify-between bg-gray-50 p-6 rounded border-l-4 border-church-secondary">
+                        <div>
+                            <h4 class="font-bold text-church-primary">Prayer Meeting</h4>
+                            <p class="text-xs text-gray-500">Wednesdays • 4:00 PM</p>
+                        </div>
+                        <span class="text-[10px] font-bold uppercase text-church-secondary">Prayer</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sermons" class="py-20 bg-church-primary text-white">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-2xl font-serif font-bold mb-8">Latest Message</h2>
+                <div class="bg-white/5 p-8 rounded max-w-xl mx-auto border border-white/10">
+                    <h5 class="font-bold text-xl mb-1 italic">"Walking by Faith"</h5>
+                    <p class="text-xs text-church-secondary font-bold uppercase tracking-widest mb-4">The Very Rev. Elijah Ajibola</p>
+                    <p class="text-sm text-gray-400">Delivered Feb 1, 2026</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="py-20 bg-white">
+            <div class="container mx-auto px-6 max-w-5xl">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                    <div>
+                        <h2 class="text-3xl font-serif font-bold text-church-primary mb-6">Contact Us</h2>
+                        <div class="space-y-4 text-sm text-gray-600">
+                            <p><strong>Address:</strong> Methodist Church, Ora Ekiti</p>
+                            <p><strong>Email:</strong> mcnora@gmail.com</p>
+                        </div>
+                    </div>
+                    <form class="space-y-4">
+                        <input type="text" placeholder="Name" class="w-full p-3 bg-gray-50 border border-gray-200 text-sm outline-none focus:border-church-secondary">
+                        <textarea placeholder="Message" rows="3" class="w-full p-3 bg-gray-50 border border-gray-200 text-sm outline-none focus:border-church-secondary"></textarea>
+                        <button class="w-full bg-church-primary text-white font-bold py-3 uppercase text-xs tracking-widest hover:bg-church-secondary transition">Send</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-church-primary text-white py-12 border-t border-white/5">
+        <div class="container mx-auto px-6 text-center">
+            <h4 class="font-serif font-bold text-lg uppercase">Methodist Church Nigeria</h4>
+            <p class="text-[10px] text-gray-400 uppercase tracking-widest mt-1">Diocese of Ifaki | Ora Circuit</p>
+            <p class="text-[10px] text-gray-500 uppercase tracking-widest mt-8">&copy; 2026 MCN ORA. Worthy is the Lamb.</p>
+        </div>
+    </footer>
+
+    <script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuToggle.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+    </script>
+</body>
+</html>
